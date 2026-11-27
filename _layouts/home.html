@@ -12,7 +12,7 @@ layout: default
 {% assign photos = page.photos %}
 
 <section class="hero" id="top">
-  <img class="hero__img" src="{{ photos.hero.src | relative_url }}" alt="{{ photos.hero.alt }}" width="{{ photos.hero.width }}" height="{{ photos.hero.height }}" fetchpriority="high">
+  <img class="hero__img" src="{{ photos.hero.src | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ photos.hero.alt }}" width="{{ photos.hero.width }}" height="{{ photos.hero.height }}" fetchpriority="high">
   <div class="hero__shade" aria-hidden="true"></div>
   <div class="hero__inner wrap">
     {% assign letters = site.wordmark | split: "" %}
@@ -158,7 +158,7 @@ layout: default
 </section>
 
 {% include site/photo.html photo=photos.contact check_only=true %}
-<section class="sec sec--last{% if photo_found %} sec--photo{% endif %}" id="contact"{% if photo_found %} style="--bg-photo: url('{{ photos.contact.src | relative_url }}')"{% endif %}>
+<section class="sec sec--last{% if photo_found %} sec--photo{% endif %}" id="contact"{% if photo_found %} style="--bg-photo: url('{{ photos.contact.src | relative_url }}?v={{ site.time | date: '%s' }}')"{% endif %}>
   <div class="wrap">
     {% include site/sec-head.html title="contact" note="say hi" %}
     <div class="who" data-reveal>

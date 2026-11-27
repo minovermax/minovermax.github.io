@@ -3,6 +3,7 @@
   exists, so a slot can be filled later just by adding the image.
   Usage: {% include site/photo.html photo=page.photos.research class="cover" %}
   With check_only=true it renders nothing and just sets `photo_found`.
+  The ?v= build stamp keeps browsers and the CDN from serving an old copy after a swap.
 {% endcomment %}
 {% assign photo_found = false %}
 {% if include.photo.src %}
@@ -12,7 +13,7 @@
 {% if photo_found and include.check_only != true %}
 <figure class="photo {{ include.class }}">
   <div class="photo__frame">
-    <img src="{{ include.photo.src | relative_url }}" alt="{{ include.photo.alt }}"{% if include.photo.width %} width="{{ include.photo.width }}" height="{{ include.photo.height }}"{% endif %} loading="lazy">
+    <img src="{{ include.photo.src | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ include.photo.alt }}"{% if include.photo.width %} width="{{ include.photo.width }}" height="{{ include.photo.height }}"{% endif %} loading="lazy">
   </div>
   {% if include.photo.caption %}{% include site/photo-caption.html photo=include.photo %}{% endif %}
 </figure>

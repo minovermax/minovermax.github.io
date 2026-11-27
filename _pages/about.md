@@ -20,7 +20,7 @@ photos:
     width: 500
     height: 375
   about:
-    src: /images/photos/portrait.webp
+    src: /images/photos/min-grad.webp
     alt: "Portrait of Soungmin (Min) Lee"
     caption: "me"
     source: "georgia tech, atlanta"
