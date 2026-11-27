@@ -24,8 +24,8 @@ photos:
     alt: "Portrait of Soungmin (Min) Lee"
     caption: "me"
     source: "georgia tech, atlanta"
-    width: 900
-    height: 900
+    width: 800
+    height: 829
   research:
     src: /images/photos/ghibli-museum.webp
     alt: "The robot soldier from Castle in the Sky on the Ghibli Museum rooftop at dusk"
