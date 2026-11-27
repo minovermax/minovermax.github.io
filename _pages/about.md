@@ -9,7 +9,7 @@ redirect_from:
 # _data/experience.yml, degrees from _data/education.yml, projects from _portfolio/.
 focus: "nlp · speech · applied ml"
 statement: "language, speech, and the software around them."
-contact_line: "research, internships, or just to say hi. email is the fastest way to reach me."
+contact_line: "research, opportunities, or just to say hi. email is the fastest way to reach me."
 # Photos placed through the homepage, one per section (files live in images/photos/).
 # A slot whose file doesn't exist yet is skipped, so it shows up once the file is added.
 # Captions read "fig. caption / source / credit"; source and credit are optional.
