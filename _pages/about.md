@@ -60,5 +60,5 @@ photos:
     height: 1200
 ---
 
-Hello, I'm **Soungmin (Min) Lee**, a B.S./M.S. student in Computer Science at **Georgia Tech**, specializing in NLP and web development.
+Hello, I'm **Soungmin Lee**, but I just go by **Min**. I'm a B.S./M.S. student in Computer Science at **Georgia Tech**, specializing in NLP and web development.
 Currently focused on NLP research and integrating LLM-powered features into web/mobile services, I enjoy building software solutions that optimize critical processes and solve complex problems.
