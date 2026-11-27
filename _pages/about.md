@@ -25,7 +25,7 @@ photos:
     caption: "me"
     source: "georgia tech, atlanta"
     width: 800
-    height: 829
+    height: 1000
   research:
     src: /images/photos/ghibli-museum.webp
     alt: "The robot soldier from Castle in the Sky on the Ghibli Museum rooftop at dusk"
